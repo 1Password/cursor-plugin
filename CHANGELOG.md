@@ -4,19 +4,8 @@ All notable changes to this plugin are documented here. A new entry is added whe
 
 ## [1.3.2] - 2026-12-08
 
-### Features
--
-
 ### Fixes
--
-
-### Security
--
-
-<!--
-PRs merged since the last release (delete this comment when done):
-* Fix mounts outside the workspace counting as part of it (#31)
--->
+- The validation hook no longer counts mounts outside the workspace as part of it, such as a sibling folder whose name starts the same way as the workspace's, or a path with `..`. (#31)
 
 ## [1.3.1] - 2026-11-03
 
