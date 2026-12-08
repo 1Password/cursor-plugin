@@ -2,6 +2,22 @@
 
 All notable changes to this plugin are documented here. A new entry is added when you push a release branch; see [Releasing](README.md#releasing).
 
+## [1.3.2] - 2026-12-08
+
+### Features
+-
+
+### Fixes
+-
+
+### Security
+-
+
+<!--
+PRs merged since the last release (delete this comment when done):
+* Fix mounts outside the workspace counting as part of it (#31)
+-->
+
 ## [1.3.1] - 2026-11-03
 
 ### Fixes
