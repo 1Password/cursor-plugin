@@ -2,6 +2,11 @@
 
 All notable changes to this plugin are documented here. A new entry is added when you push a release branch; see [Releasing](README.md#releasing).
 
+## [1.3.2] - 2026-12-08
+
+### Fixes
+- The validation hook no longer counts mounts outside the workspace as part of it, such as a sibling folder whose name starts the same way as the workspace's, or a path with `..`. (#31)
+
 ## [1.3.1] - 2026-11-03
 
 ### Fixes
